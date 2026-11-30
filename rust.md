@@ -164,3 +164,7 @@ let input = env::args().nth(1)
 ### Cross-compile easily
 
 - [priteshtupe.com/posts/cargo-cross-compile/](https://priteshtupe.com/posts/cargo-cross-compile/)
+
+### Simple website with axum and askama
+
+- [priteshtupe.com/posts/rust-spa-tutorial/](https://priteshtupe.com/posts/rust-spa-tutorial/)

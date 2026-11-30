@@ -25,11 +25,14 @@ modified: "Thu May  7 10:46:56 EDT 2026"
   <dict>
     <key>Label</key>
     <string>com.zettelmerken.dailyreview</string>
+
     <key>ServiceDescription</key>
     <string>Zettelmerken Daily Review</string>
+
     <!-- Optional, if it's a direct script or binary -->
     <key>Program</key>
     <string>/Users/pritesh/.local/bin/zettelmerkenh</string>
+
     <key>ProgramArguments</key>
     <array>
       <!-- First option is always the script/binary path -->
@@ -37,9 +40,17 @@ modified: "Thu May  7 10:46:56 EDT 2026"
       <string>-m</string>
       <string>zettelmerken</string>
     </array>
-    <!-- Run on load (at bootup) -->
+
+    <key>EnvironmentVariables</key>
+    <dict>
+      <key>TOTO</key>
+      <string>test</string>
+    </dict>
+
+    <!-- Run on bootup -->
     <key>RunAtLoad</key>
     <true />
+
     <!-- Run Daily at 00:10 min -->
     <key>StartCalendarInterval</key>
     <dict>
@@ -48,11 +59,11 @@ modified: "Thu May  7 10:46:56 EDT 2026"
       <key>Minute</key>
       <integer>10</integer>
     </dict>
-    <key>EnvironmentVariables</key>
-    <dict>
-      <key>TOTO</key>
-      <string>test</string>
-    </dict>
+
+    <!-- retry interval min -->
+    <key>ThrottleInterval</key>
+    <integer>30</integer>
+
     <!-- For Debugging
     <key>StandardErrorPath</key>
     <string>/tmp/com.zettelmerken.dailyreview.err</string>
