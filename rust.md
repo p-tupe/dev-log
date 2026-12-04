@@ -1,5 +1,5 @@
 ---
-modified: Thu Nov 5 19:30:44 2026 -0500
+modified: 2026-11-30T13:04:12-05:00
 ---
 
 # Rust
@@ -84,6 +84,8 @@ Can use this to add README as doc string
 
 ### Build a cross-platform executable
 
+- [https://priteshtupe.com/posts/cargo-cross-compile/](https://priteshtupe.com/posts/cargo-cross-compile/)
+
 > As seen on [official docker rust image](https://hub.docker.com/_/rust/#compile-your-app-inside-the-docker-container)
 
 ```bash
@@ -153,7 +155,7 @@ let input = env::args().nth(1)
 // Ctrl-D to end if stdin ip
 ```
 
-## State-Type Pattern
+### State-Type Pattern
 
 - [priteshtupe.com/posts/state-type-rust/](https://priteshtupe.com/posts/state-type-rust/)
 
@@ -165,6 +167,10 @@ let input = env::args().nth(1)
 
 - [priteshtupe.com/posts/cargo-cross-compile/](https://priteshtupe.com/posts/cargo-cross-compile/)
 
-### Simple website with axum and askama
+### Build a simple website with axum and askama
 
 - [priteshtupe.com/posts/rust-spa-tutorial/](https://priteshtupe.com/posts/rust-spa-tutorial/)
+
+### Multi-thread on cpu-bound tasks
+
+- [priteshtupe.com/posts/rust-threads-scope/](https://priteshtupe.com/posts/rust-threads-scope/)
